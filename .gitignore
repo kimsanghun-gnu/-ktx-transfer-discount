@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# 외부 검증용 실제 발매 자료는 올리지 않는다
+data/sales*.csv
